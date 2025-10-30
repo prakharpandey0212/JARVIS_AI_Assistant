@@ -8,7 +8,7 @@ recognizer=sr.Recognizer()
 engine =pyttsx3.init()
 
 def aiprocess(command):
-    client=OpenAI(api_key="AIzaSyAO9BkpDQtJ3MoRDgoBXUApPOoU2VGS57k",
+    client=OpenAI(api_key="AIzaSyAO9BkpDQtJ3_MoRDgoBXUApPOoU2VGS57k",
     )
     
     comletion=client.chat.completions.create(
